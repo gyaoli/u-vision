@@ -1,0 +1,6 @@
+{
+  "name": "星光影院",
+  "description": "安卓电视U盘影音中心，支持U盘文件与电影自动识别、媒体信息解析、文件夹分类、遥控器海报墙浏览与全功能视频播放控制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

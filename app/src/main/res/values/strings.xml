@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">U视界</string>
+
+    <!-- Sidebar & Folder Menu -->
+    <string name="folder_all_movies">全部影视</string>
+    <string name="folder_menu_empty">暂无目录</string>
+    <string name="folder_movie_count">%1$d 部</string>
+    <string name="sorted_by_name_hint">按名称排序</string>
+    <string name="search_bar_placeholder">搜索片名 / 拼音</string>
+    <string name="search_clear_button">清除</string>
+    <string name="search_no_results_title">未找到影片</string>
+    <string name="search_no_results_subtitle">「%1$s」中无“%2$s”相关结果</string>
+    <string name="theme_switch_button">主题配色</string>
+    <string name="theme_dialog_title">主题配色</string>
+    <string name="theme_dialog_subtitle">即时生效并自动保存</string>
+
+    <!-- USB Auto Read & Empty States -->
+    <string name="usb_connected_badge">已连 %1$d 个</string>
+    <string name="usb_waiting_badge">未插 U 盘</string>
+    <string name="usb_direct_permission_title">需要存储权限</string>
+    <string name="usb_direct_permission_desc">授权后自动读取 U 盘影片</string>
+    <string name="usb_grant_direct_button">去授权</string>
+    <string name="usb_manual_pick_button">选目录</string>
+    <string name="usb_rescan_button">刷新</string>
+    <string name="usb_scanning_status">正在扫描 U 盘…</string>
+    <string name="usb_waiting_title">请插入 U 盘</string>
+    <string name="usb_waiting_subtitle">插入 U 盘后自动显示目录与影片</string>
+
+    <!-- Player Controls -->
+    <string name="action_back">返回</string>
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_rewind_10">后退 10 秒</string>
+    <string name="player_forward_10">快进 10 秒</string>
+    <string name="player_prev_video">上一部</string>
+    <string name="player_next_video">下一部</string>
+    <string name="player_volume_up">增大音量</string>
+    <string name="player_volume_down">减小音量</string>
+    <string name="player_mute">静音</string>
+    <string name="player_volume_label">音量 %1$d%%</string>
+    <string name="player_muted_label">已静音</string>
+    <string name="player_aspect_fit">适应</string>
+    <string name="player_aspect_fill">裁剪</string>
+    <string name="player_aspect_zoom">拉伸</string>
+    <string name="player_remote_hint">左右 快进/后退 · 上下 上/下一集 · 确认 暂停/菜单 · 返回 退出</string>
+    <string name="player_error_playback">无法播放，请检查格式或 U 盘</string>
+    <string name="player_buffering">缓冲中…</string>
+</resources>
